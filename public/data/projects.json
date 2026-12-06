@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:06:01.038Z",
+  "generatedAt": "2026-12-06T19:02:59.066Z",
   "projects": [
     {
       "id": "mcp-ssh-secure",
@@ -61,8 +61,8 @@
       "repoUrl": "https://github.com/mnofresno/github-autodeploy",
       "demoUrl": null,
       "asset": "assets/img/projects/github-autodeploy.svg",
-      "updatedAt": "2026-11-05T13:10:01Z",
-      "stars": 5,
+      "updatedAt": "2026-12-06T08:38:11Z",
+      "stars": 6,
       "forks": 1
     },
     {
